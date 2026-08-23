@@ -1,0 +1,53 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#1a1a1a;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.meme{
+    position:relative;
+    width:420px;
+}
+
+.meme img{
+    width:100%;
+    display:block;
+    border-radius:10px;
+}
+
+.caption{
+    position:absolute;
+    width:100%;
+    text-align:center;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size:2rem;
+    color:white;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    padding:0 12px;
+
+    /* Classic meme outline */
+    -webkit-text-stroke:2px black;
+    text-shadow:
+        2px 2px 0 #000,
+        -2px -2px 0 #000,
+        2px -2px 0 #000,
+        -2px 2px 0 #000,
+        0 0 8px #000;
+}
+
+.top{
+    top:15px;
+}
+
+.bottom{
+    bottom:20px;
+}

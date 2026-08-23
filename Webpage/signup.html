@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+
+    <link rel="stylesheet" href="signup.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+    <div class="logo">
+        <i class="fa-solid fa-leaf"></i>
+        <h2>Calm & Co.</h2>
+    </div>
+
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="notification">
+        <i class="fa-solid fa-bell"></i>
+        <span>3</span>
+    </div>
+
+</nav>
+
+<!-- Hero -->
+
+<section class="hero">
+
+<div class="signup-card">
+
+<h1>Create Account</h1>
+<p>Join Calm & Co. today 🌿</p>
+
+<form id="signupForm">
+
+<div class="input-box">
+<i class="fa-solid fa-user"></i>
+<input type="text" id="name" placeholder="Full Name" required>
+</div>
+
+<div class="input-box">
+<i class="fa-solid fa-envelope"></i>
+<input type="email" id="email" placeholder="Email Address" required>
+</div>
+
+<div class="input-box">
+<i class="fa-solid fa-lock"></i>
+<input type="password" id="password" placeholder="Password" required>
+</div>
+
+<div class="input-box">
+<i class="fa-solid fa-lock"></i>
+<input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+</div>
+
+<button type="submit">Create Account</button>
+
+<div class="login">
+Already have an account?
+<a href="login.html">Login</a>
+</div>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Calm & Co. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+const form = document.getElementById("signupForm");
+
+form.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+const name=document.getElementById("name").value.trim();
+const email=document.getElementById("email").value.trim();
+const password=document.getElementById("password").value;
+const confirm=document.getElementById("confirmPassword").value;
+
+if(password!==confirm){
+
+alert("Passwords do not match.");
+return;
+
+}
+
+// User Object
+
+const user={
+
+name:name,
+email:email,
+password:password
+
+};
+
+// Save to Local Storage
+
+localStorage.setItem("user",JSON.stringify(user));
+
+alert("Account Created Successfully!");
+
+form.reset();
+
+// Optional redirect
+  window.location.href="yay.html";
+
+});
+
+</script>
+
+</body>
+</html>

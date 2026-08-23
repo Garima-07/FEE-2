@@ -1,0 +1,190 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff4b6e,#ff8c68);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+
+    width:650px;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+
+}
+
+h1{
+
+    text-align:center;
+    margin-bottom:25px;
+    color:#ff2d55;
+
+}
+
+.input-box{
+
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+
+}
+
+input{
+
+    flex:1;
+    padding:12px;
+    font-size:17px;
+    border:2px solid hotpink;
+    border-radius:8px;
+    outline:none;
+
+}
+
+input:focus{
+
+    border-color:#ff2d55;
+
+}
+
+#addBtn{
+
+    width:100px;
+    border:none;
+    background:#ff2d55;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+#addBtn:hover{
+
+    background:#d81b60;
+
+}
+
+#count{
+
+    margin-bottom:20px;
+    color:#555;
+
+}
+
+.todo-item{
+
+    background:#fafafa;
+    border-left:8px solid hotpink;
+    padding:15px;
+    margin:15px 0;
+    border-radius:8px;
+
+}
+
+.task{
+
+    font-size:18px;
+    margin-bottom:10px;
+    word-break:break-word;
+
+}
+
+.date{
+
+    color:gray;
+    font-size:13px;
+    margin-bottom:12px;
+
+}
+
+.buttons{
+
+    display:flex;
+    gap:10px;
+}
+
+button{
+
+    padding:8px 14px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+
+}
+
+.delete{
+
+    background:red;
+    color:white;
+
+}
+
+.edit{
+
+    background:orange;
+    color:white;
+
+}
+
+.complete{
+
+    background:green;
+    color:white;
+
+}
+
+.completed{
+
+    background:#c8f7c5;
+    border-left-color:green;
+}
+
+.completed .task{
+
+    text-decoration:line-through;
+    color:gray;
+
+}
+
+.save{
+
+    background:#2196f3;
+    color:white;
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+#searchInput{
+    flex:1;
+    padding:12px;
+    font-size:17px;
+    border:2px solid #2196f3;
+    border-radius:8px;
+}
+
+#searchBtn{
+    width:100px;
+    background:#2196f3;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+#searchBtn:hover{
+    background:#1565c0;
+}
